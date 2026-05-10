@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portifólio - Victor Alves</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">Victor Alves</div>
+            <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-links">
+                <li><a href="index.html">Início</a></li>
+                <li><a href="contato.html">Contato</a></li>
+                <li><button id="dark-mode-toggle">Alterar tema</button></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="perfil" class="container">
+            <img src="/imagens/victor.png" alt="Foto de Perfil" class="profile-img">
+            <div class="perfil-info">
+                <h1>Victor Hugo Alves Pinheiro</h1>
+                <p>Desenvolvedor Front-end.</p>
+            </div>
+        </section>
+
+        <section id="formacao" class="container">
+            <h2>Formação Acadêmica</h2>
+            <ul>
+                <li>Análise e Desenvolvimento de Sistemas - Universidade Anhanguera (cursando)</li>
+            </ul>
+        </section>
+
+        <section id="experiencia" class="container">
+            <h2>Experiência</h2>
+            <ol>
+                <li>Estagiário de Desenvolvimento Front-end - Agência FG</li>
+                <li>Desenvolvedor Web Freelancer</li>
+            </ol>
+        </section>
+
+        <section id="habilidades" class="container">
+            <h2>Habilidades</h2>
+            <div class="skills-grid">
+                <span>HTML5</span>
+                <span>CSS3</span>
+                <span>JavaScript</span>
+                <span>Typescript</span>
+                <span>React</span>
+            </div>
+        </section>
+
+        <section id="projetos" class="container">
+            <h2>Projetos</h2>
+            <div class="galeria">
+                <div class="galeria-item">
+                    <a href="https://urbandriveabc.vercel.app/" target="_blank">
+                        <img src="/imagens/urbandrive.png" alt="Projeto UrbanDriveAbc">
+                        <span>Urban Drive ABC</span>
+                    </a>
+                </div>
+                <div class="galeria-item">
+                    <a href="https://mentoriaigoralves.com/" target="_blank">
+                        <img src="/imagens/mentoria.png" alt="Projeto Mentoria Igor Alves">
+                        <span>Mentoria Igor Alves</span>
+                    </a>
+                </div>
+                <div class="galeria-item">
+                    <a href="http://victoralsp.github.io/projeto-integrado/" target="_blank">
+                        <img src="/imagens/catevento.png" alt="Projeto Integrado Faculdade">
+                        <span>Catevento</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section id="sobre" class="container">
+            <h2>Sobre Mim</h2>
+            <button class="btn-toggle" id="btn-sobre" aria-expanded="false">Ver mais</button>
+            <div class="conteudo-toggle" id="conteudo-sobre">
+                <div>
+                    <p>Sou estudante de Análise e Desenvolvimento de Sistemas, apaixonado por criar interfaces modernas e funcionais. Atualmente estagiando na Agência FG, onde aplico HTML, CSS, JavaScript, Typescript e React.JS no dia a dia.</p>
+                    <p>Fora do código, sou fã do universo Marvel — especialmente do Homem-Aranha (acho que deu pra perceber kkkk).</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <aside class="links-sociais">
+        <h3>Redes Profissionais</h3>
+        <a href="https://www.linkedin.com/in/victoralsp/" target="_blank">LinkedIn</a> | <a href="https://github.com/victoralsp" target="_blank">GitHub</a>
+    </aside>
+
+    <footer>
+        <p>&copy; 2026 - Desenvolvido por Victor Hugo Alves Pinheiro</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
